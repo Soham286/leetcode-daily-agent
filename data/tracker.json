@@ -4326,6 +4326,15 @@
       "warning_one_sent": false,
       "warning_two_sent": false,
       "daily_email_sent_at": "2026-11-29T14:37:44.929478-08:00"
+    },
+    {
+      "date": "2026-11-30",
+      "created_at": "2026-11-30T22:39:47.371184-08:00",
+      "questions": [],
+      "daily_email_sent": true,
+      "warning_one_sent": false,
+      "warning_two_sent": false,
+      "daily_email_sent_at": "2026-11-30T22:39:48.899354-08:00"
     }
   ],
   "contests": [],
