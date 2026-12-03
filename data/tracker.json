@@ -4342,9 +4342,10 @@
       "questions": [],
       "daily_email_sent": true,
       "warning_one_sent": true,
-      "warning_two_sent": false,
+      "warning_two_sent": true,
       "daily_email_sent_at": "2026-12-02T05:45:36.461740-08:00",
-      "warning_one_sent_at": "2026-12-03"
+      "warning_one_sent_at": "2026-12-03",
+      "warning_two_sent_at": "2026-12-03"
     }
   ],
   "contests": [],
