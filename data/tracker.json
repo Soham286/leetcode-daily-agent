@@ -1435,7 +1435,7 @@
       "status": "assigned",
       "assigned_count": 1,
       "attempt_count": 0,
-      "review_count": 0,
+      "review_count": 1,
       "hint_used": false,
       "solution_viewed": false,
       "confidence": null,
@@ -1443,7 +1443,7 @@
       "mistake": "",
       "pattern": "",
       "first_assigned_at": "2026-10-08T13:39:13.557566-07:00",
-      "last_assigned_at": "2026-10-08T13:39:13.557566-07:00",
+      "last_assigned_at": "2026-12-05T14:40:02.646168-08:00",
       "started_at": null,
       "solved_at": null,
       "last_reviewed_at": null,
@@ -1606,7 +1606,7 @@
       "status": "assigned",
       "assigned_count": 1,
       "attempt_count": 0,
-      "review_count": 1,
+      "review_count": 2,
       "hint_used": false,
       "solution_viewed": false,
       "confidence": null,
@@ -1614,7 +1614,7 @@
       "mistake": "",
       "pattern": "",
       "first_assigned_at": "2026-10-10T12:13:34.444645-07:00",
-      "last_assigned_at": "2026-10-17T10:50:14.391008-07:00",
+      "last_assigned_at": "2026-12-05T14:40:02.646168-08:00",
       "started_at": null,
       "solved_at": null,
       "last_reviewed_at": null,
@@ -4365,6 +4365,30 @@
       "warning_one_sent": false,
       "warning_two_sent": false,
       "daily_email_sent_at": "2026-12-04T15:07:11.820804-08:00"
+    },
+    {
+      "date": "2026-12-05",
+      "created_at": "2026-12-05T14:40:02.646168-08:00",
+      "questions": [
+        {
+          "id": "sde-054",
+          "type": "review",
+          "status": "pending",
+          "assigned_at": "2026-12-05T14:40:02.646168-08:00",
+          "completed_at": null
+        },
+        {
+          "id": "sde-034",
+          "type": "review",
+          "status": "pending",
+          "assigned_at": "2026-12-05T14:40:02.646168-08:00",
+          "completed_at": null
+        }
+      ],
+      "daily_email_sent": true,
+      "warning_one_sent": false,
+      "warning_two_sent": false,
+      "daily_email_sent_at": "2026-12-05T14:40:04.355401-08:00"
     }
   ],
   "contests": [],
