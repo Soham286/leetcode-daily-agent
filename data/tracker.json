@@ -4470,9 +4470,10 @@
         }
       ],
       "daily_email_sent": true,
-      "warning_one_sent": false,
+      "warning_one_sent": true,
       "warning_two_sent": false,
-      "daily_email_sent_at": "2026-12-12T00:08:50.202674-08:00"
+      "daily_email_sent_at": "2026-12-12T00:08:50.202674-08:00",
+      "warning_one_sent_at": "2026-12-12"
     }
   ],
   "contests": [],
