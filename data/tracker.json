@@ -4512,6 +4512,15 @@
       "warning_one_sent": false,
       "warning_two_sent": false,
       "daily_email_sent_at": "2026-12-16T14:59:10.256128-08:00"
+    },
+    {
+      "date": "2026-12-17",
+      "created_at": "2026-12-17T12:27:25.818513-08:00",
+      "questions": [],
+      "daily_email_sent": true,
+      "warning_one_sent": false,
+      "warning_two_sent": false,
+      "daily_email_sent_at": "2026-12-17T12:27:26.850534-08:00"
     }
   ],
   "contests": [],
